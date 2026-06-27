@@ -3,7 +3,13 @@ import { Bell, Play, Youtube } from "lucide-react";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#16233F]">
+    <section
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-cover bg-center"
+      style={{ backgroundImage: `url('/lumen_banner_2560x1440.png')` }}
+    >
+      {/* Overlay for better text readability */}
+      <div className="absolute inset-0 bg-[#16233F]/80" />
+
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {/* Radial glow */}
