@@ -33,23 +33,23 @@ const audiences = [
 
 const AudienceSection = () => {
   return (
-    <section className="relative bg-background py-24 sm:py-32 px-6 overflow-hidden">
+    <section className="relative bg-[#16233F] py-24 sm:py-32 px-6 overflow-hidden">
       {/* Decorative background */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/4 right-0 w-96 h-96 rounded-full bg-primary/3 blur-3xl" />
-        <div className="absolute bottom-1/4 left-0 w-96 h-96 rounded-full bg-primary/3 blur-3xl" />
+        <div className="absolute top-1/4 right-0 w-96 h-96 rounded-full bg-[#F5A623]/3 blur-3xl" />
+        <div className="absolute bottom-1/4 left-0 w-96 h-96 rounded-full bg-[#F5A623]/3 blur-3xl" />
       </div>
 
       <div className="relative z-10 max-w-6xl mx-auto">
         {/* Section header */}
         <div className="text-center mb-16">
-          <span className="text-primary text-sm font-semibold tracking-widest uppercase mb-4 block">
+          <span className="text-[#F5A623] text-sm font-semibold tracking-widest uppercase mb-4 block">
             Who It's For
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4">
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#FBF3E4] mb-4">
             There Is a Place for You Here
           </h2>
-          <p className="text-muted-foreground text-base max-w-xl mx-auto">
+          <p className="text-[#FBF3E4]/70 text-base max-w-xl mx-auto">
             Whoever you are, wherever you come from — these stories are for you.
           </p>
         </div>
@@ -61,24 +61,24 @@ const AudienceSection = () => {
             return (
               <div
                 key={idx}
-                className="group relative bg-card rounded-2xl p-8 border border-primary/5 hover:border-primary/20 transition-all duration-500 hover:bg-secondary flex gap-6"
+                className="group relative bg-[#1A2B4D] rounded-2xl p-8 border border-[#F5A623]/5 hover:border-[#F5A623]/20 transition-all duration-500 hover:bg-[#1E335C] flex gap-6"
               >
                 {/* Icon column */}
                 <div className="flex-shrink-0">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/15 transition-colors duration-500">
-                    <Icon className="w-6 h-6 text-primary" />
+                  <div className="w-14 h-14 rounded-2xl bg-[#F5A623]/10 border border-[#F5A623]/20 flex items-center justify-center group-hover:bg-[#F5A623]/15 transition-colors duration-500">
+                    <Icon className="w-6 h-6 text-[#F5A623]" />
                   </div>
                 </div>
 
                 {/* Content column */}
                 <div>
-                  <span className="text-primary/60 text-xs font-semibold tracking-wider uppercase mb-1 block">
+                  <span className="text-[#F5A623]/60 text-xs font-semibold tracking-wider uppercase mb-1 block">
                     {item.accent}
                   </span>
-                  <h3 className="text-xl font-bold text-foreground mb-2 font-serif">
+                  <h3 className="text-xl font-bold text-[#FBF3E4] mb-2 font-serif">
                     {item.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
+                  <p className="text-[#FBF3E4]/70 text-sm leading-relaxed">
                     {item.description}
                   </p>
                 </div>
