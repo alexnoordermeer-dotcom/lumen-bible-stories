@@ -3,22 +3,22 @@ import { Bell, Play, Youtube } from "lucide-react";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#0D0B1E]">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {/* Radial glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-gradient-radial from-[#D4A853]/20 via-[#D4A853]/5 to-transparent" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-gradient-radial from-primary/20 via-primary/5 to-transparent" />
 
         {/* Light rays from top center */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-[#D4A853]/40 via-[#D4A853]/10 to-transparent" />
-        <div className="absolute top-0 left-[calc(50%-80px)] -translate-x-1/2 w-px h-3/4 bg-gradient-to-b from-[#D4A853]/20 via-transparent to-transparent rotate-12 origin-top" />
-        <div className="absolute top-0 left-[calc(50%+80px)] -translate-x-1/2 w-px h-3/4 bg-gradient-to-b from-[#D4A853]/20 via-transparent to-transparent -rotate-12 origin-top" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-full bg-gradient-to-b from-primary/40 via-primary/10 to-transparent" />
+        <div className="absolute top-0 left-[calc(50%-80px)] -translate-x-1/2 w-px h-3/4 bg-gradient-to-b from-primary/20 via-transparent to-transparent rotate-12 origin-top" />
+        <div className="absolute top-0 left-[calc(50%+80px)] -translate-x-1/2 w-px h-3/4 bg-gradient-to-b from-primary/20 via-transparent to-transparent -rotate-12 origin-top" />
 
         {/* Subtle particles */}
         {[...Array(20)].map((_, i) => (
           <div
             key={i}
-            className="absolute rounded-full bg-[#D4A853]/30"
+            className="absolute rounded-full bg-primary/30"
             style={{
               width: Math.random() * 3 + 1 + "px",
               height: Math.random() * 3 + 1 + "px",
@@ -34,26 +34,26 @@ const HeroSection = () => {
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         {/* Small badge */}
-        <div className="inline-flex items-center gap-2 bg-[#D4A853]/10 border border-[#D4A853]/30 rounded-full px-5 py-2 mb-8 animate-fade-in">
-          <Youtube className="w-4 h-4 text-[#D4A853]" />
-          <span className="text-[#D4A853] text-sm font-medium tracking-wider uppercase">
+        <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-5 py-2 mb-8 animate-fade-in">
+          <Youtube className="w-4 h-4 text-primary" />
+          <span className="text-primary text-sm font-medium tracking-wider uppercase">
             YouTube Channel
           </span>
         </div>
 
         {/* Main heading */}
-        <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-tight animate-fade-in-up">
+        <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-foreground mb-6 leading-tight animate-fade-in-up">
           Lumen{" "}
-          <span className="text-[#D4A853]">Bible Stories</span>
+          <span className="text-primary">Bible Stories</span>
         </h1>
 
         {/* Tagline */}
-        <p className="text-[#C4B5A0] text-lg sm:text-xl md:text-2xl font-light italic mb-4 animate-fade-in-up animate-delay-100">
+        <p className="text-foreground/80 text-lg sm:text-xl md:text-2xl font-light italic mb-4 animate-fade-in-up animate-delay-100">
           Ancient stories, new light.
         </p>
 
         {/* Description */}
-        <p className="text-[#8B8597] text-base sm:text-lg max-w-2xl mx-auto mb-10 animate-fade-in-up animate-delay-200">
+        <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto mb-10 animate-fade-in-up animate-delay-200">
           Where the Bible comes to life in cinematic 3D animation. From Genesis to
           the Gospels, we retell the greatest stories ever told — beautifully
           animated for the whole family.
@@ -63,7 +63,7 @@ const HeroSection = () => {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up animate-delay-300">
           <Button
             size="lg"
-            className="bg-[#D4A853] hover:bg-[#C49A3C] text-[#0D0B1E] font-semibold text-base px-8 py-6 rounded-xl shadow-lg shadow-[#D4A853]/25 transition-all duration-300 hover:scale-105 group"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-base px-8 py-6 rounded-xl shadow-lg shadow-primary/25 transition-all duration-300 hover:scale-105 group"
           >
             <Bell className="w-5 h-5 mr-2 group-hover:animate-swing" />
             Subscribe & Turn on the Bell
@@ -71,7 +71,7 @@ const HeroSection = () => {
           <Button
             size="lg"
             variant="outline"
-            className="border-[#D4A853]/40 text-[#D4A853] hover:bg-[#D4A853]/10 font-medium text-base px-8 py-6 rounded-xl transition-all duration-300 hover:scale-105"
+            className="border-primary/40 text-primary hover:bg-primary/10 font-medium text-base px-8 py-6 rounded-xl transition-all duration-300 hover:scale-105"
           >
             <Play className="w-5 h-5 mr-2" />
             Watch Trailer
@@ -80,8 +80,8 @@ const HeroSection = () => {
 
         {/* Scroll indicator */}
         <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
-          <span className="text-[#8B8597] text-xs tracking-widest uppercase">Scroll</span>
-          <div className="w-px h-8 bg-gradient-to-b from-[#D4A853]/60 to-transparent" />
+          <span className="text-muted-foreground text-xs tracking-widest uppercase">Scroll</span>
+          <div className="w-px h-8 bg-gradient-to-b from-primary/60 to-transparent" />
         </div>
       </div>
     </section>
