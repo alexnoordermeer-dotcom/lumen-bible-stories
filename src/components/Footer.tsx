@@ -6,6 +6,7 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
         {/* Brand */}
         <div className="flex items-center gap-2">
+          <img src="/lumen_profile_800x800.png" alt="Lumen Bible Stories Logo" className="h-8 w-8 object-contain" />
           <span className="font-serif text-xl font-bold text-[#FBF3E4]">
             Lumen <span className="text-[#F5A623]">Bible Stories</span>
           </span>

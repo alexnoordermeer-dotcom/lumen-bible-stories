@@ -34,11 +34,8 @@ const HeroSection = () => {
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         {/* Small badge */}
-        <div className="inline-flex items-center gap-2 bg-[#F5A623]/10 border border-[#F5A623]/30 rounded-full px-5 py-2 mb-8 animate-fade-in">
-          <Youtube className="w-4 h-4 text-[#F5A623]" />
-          <span className="text-[#F5A623] text-sm font-medium tracking-wider uppercase">
-            YouTube Channel
-          </span>
+        <div className="mb-8 animate-fade-in">
+          <img src="/lumen_profile_800x800.png" alt="Lumen Bible Stories Logo" className="mx-auto h-24 w-24 sm:h-32 sm:w-32 object-contain" />
         </div>
 
         {/* Main heading */}
